@@ -1,0 +1,1203 @@
+{
+  "protocol": "Equal-Time 1T Controlled Ablation (seed=42, budget=0.5s for n<=1500 else 1.5s)",
+  "total_runs": 88,
+  "wall_sec": 12.01,
+  "arm_summary": {
+    "RCM_CuthillMcKee": {
+      "mean_gap_vs_petit_sa_pct": 220.4058,
+      "median_gap_vs_petit_sa_pct": 113.8943,
+      "mean_reduction_vs_normal_pct": 26.8209,
+      "total_wirelength_sum": 36958230
+    },
+    "Spectral_Fiedler": {
+      "mean_gap_vs_petit_sa_pct": 72.1205,
+      "median_gap_vs_petit_sa_pct": 53.3719,
+      "mean_reduction_vs_normal_pct": 43.3164,
+      "total_wirelength_sum": 37262233
+    },
+    "SA_Random_Abl": {
+      "mean_gap_vs_petit_sa_pct": 29.1596,
+      "median_gap_vs_petit_sa_pct": 25.4736,
+      "mean_reduction_vs_normal_pct": 54.4408,
+      "total_wirelength_sum": 30214592
+    },
+    "BW_MINLA_PRISM": {
+      "mean_gap_vs_petit_sa_pct": 0.8795,
+      "median_gap_vs_petit_sa_pct": 1.2922,
+      "mean_reduction_vs_normal_pct": 63.1721,
+      "total_wirelength_sum": 28402338
+    }
+  },
+  "paired_wilcoxon_vs_prism": {
+    "RCM_CuthillMcKee": {
+      "wins": 22,
+      "ties": 0,
+      "losses": 0,
+      "mean_improvement_pct": 49.1289,
+      "wilcoxon_stat": 253.0,
+      "p_value_one_sided": 2.384185791015625e-07
+    },
+    "Spectral_Fiedler": {
+      "wins": 22,
+      "ties": 0,
+      "losses": 0,
+      "mean_improvement_pct": 33.113,
+      "wilcoxon_stat": 253.0,
+      "p_value_one_sided": 2.384185791015625e-07
+    },
+    "SA_Random_Abl": {
+      "wins": 17,
+      "ties": 2,
+      "losses": 3,
+      "mean_improvement_pct": 17.8507,
+      "wilcoxon_stat": 197.0,
+      "p_value_one_sided": 8.392333984375e-05
+    }
+  },
+  "rows": [
+    {
+      "index": 1,
+      "name": "3elt",
+      "family": "FEM_Mesh",
+      "n": 4720,
+      "m": 13722,
+      "budget_sec": 1.5,
+      "petit_sa_2003": 375369,
+      "petit_normal_true": 1060932,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 4720,
+          "m": 13722,
+          "cost": 920366,
+          "blind_lb": 27135,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0114
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 4720,
+          "m": 13722,
+          "cost": 618674,
+          "blind_lb": 27135,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0514
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 4720,
+          "m": 13722,
+          "cost": 711170,
+          "blind_lb": 27135,
+          "evals": 6421154,
+          "sa_steps": 6421154,
+          "elapsed_sec": 1.5016
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 4720,
+          "m": 13722,
+          "cost": 378641,
+          "blind_lb": 27135,
+          "evals": 10584657,
+          "sa_steps": 1584821,
+          "elapsed_sec": 1.5574
+        }
+      }
+    },
+    {
+      "index": 2,
+      "name": "airfoil1",
+      "family": "FEM_Mesh",
+      "n": 4253,
+      "m": 12289,
+      "budget_sec": 1.5,
+      "petit_sa_2003": 297222,
+      "petit_normal_true": 407921,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 4253,
+          "m": 12289,
+          "cost": 771920,
+          "blind_lb": 24220,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0041
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 4253,
+          "m": 12289,
+          "cost": 412386,
+          "blind_lb": 24220,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0487
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 4253,
+          "m": 12289,
+          "cost": 580117,
+          "blind_lb": 24220,
+          "evals": 6687236,
+          "sa_steps": 6687236,
+          "elapsed_sec": 1.5035
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 4253,
+          "m": 12289,
+          "cost": 300485,
+          "blind_lb": 24220,
+          "evals": 9755040,
+          "sa_steps": 1591339,
+          "elapsed_sec": 1.5791
+        }
+      }
+    },
+    {
+      "index": 3,
+      "name": "bintree10",
+      "family": "Structured",
+      "n": 1023,
+      "m": 1022,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 6413,
+      "petit_normal_true": 262143,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1023,
+          "m": 1022,
+          "cost": 137335,
+          "blind_lb": 1277,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1023,
+          "m": 1022,
+          "cost": 33664,
+          "blind_lb": 1277,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0193
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1023,
+          "m": 1022,
+          "cost": 11091,
+          "blind_lb": 1277,
+          "evals": 2115590,
+          "sa_steps": 2115590,
+          "elapsed_sec": 0.5035
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1023,
+          "m": 1022,
+          "cost": 3761,
+          "blind_lb": 1277,
+          "evals": 2706757,
+          "sa_steps": 960078,
+          "elapsed_sec": 0.5154
+        }
+      }
+    },
+    {
+      "index": 4,
+      "name": "c1y",
+      "family": "VLSI",
+      "n": 828,
+      "m": 1749,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 62936,
+      "petit_normal_true": 369905,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 828,
+          "m": 1749,
+          "cost": 236323,
+          "blind_lb": 14101,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 828,
+          "m": 1749,
+          "cost": 102733,
+          "blind_lb": 14101,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0248
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 828,
+          "m": 1749,
+          "cost": 81545,
+          "blind_lb": 14101,
+          "evals": 1939177,
+          "sa_steps": 1939177,
+          "elapsed_sec": 0.5025
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 828,
+          "m": 1749,
+          "cost": 63764,
+          "blind_lb": 14101,
+          "evals": 1722518,
+          "sa_steps": 680935,
+          "elapsed_sec": 0.5244
+        }
+      }
+    },
+    {
+      "index": 5,
+      "name": "c2y",
+      "family": "VLSI",
+      "n": 980,
+      "m": 2102,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 80134,
+      "petit_normal_true": 517737,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 980,
+          "m": 2102,
+          "cost": 283976,
+          "blind_lb": 16474,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 980,
+          "m": 2102,
+          "cost": 119686,
+          "blind_lb": 16474,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0057
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 980,
+          "m": 2102,
+          "cost": 107203,
+          "blind_lb": 16474,
+          "evals": 2356845,
+          "sa_steps": 2356845,
+          "elapsed_sec": 0.5004
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 980,
+          "m": 2102,
+          "cost": 84905,
+          "blind_lb": 16474,
+          "evals": 2364890,
+          "sa_steps": 909302,
+          "elapsed_sec": 0.524
+        }
+      }
+    },
+    {
+      "index": 6,
+      "name": "c3y",
+      "family": "VLSI",
+      "n": 1327,
+      "m": 2844,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 124712,
+      "petit_normal_true": 787049,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1327,
+          "m": 2844,
+          "cost": 452385,
+          "blind_lb": 20875,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1327,
+          "m": 2844,
+          "cost": 192449,
+          "blind_lb": 20875,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0127
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1327,
+          "m": 2844,
+          "cost": 202171,
+          "blind_lb": 20875,
+          "evals": 2443483,
+          "sa_steps": 2443483,
+          "elapsed_sec": 0.5001
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1327,
+          "m": 2844,
+          "cost": 131331,
+          "blind_lb": 20875,
+          "evals": 2789865,
+          "sa_steps": 779985,
+          "elapsed_sec": 0.5052
+        }
+      }
+    },
+    {
+      "index": 7,
+      "name": "c4y",
+      "family": "VLSI",
+      "n": 1366,
+      "m": 2915,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 116382,
+      "petit_normal_true": 919089,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1366,
+          "m": 2915,
+          "cost": 420143,
+          "blind_lb": 16404,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0003
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1366,
+          "m": 2915,
+          "cost": 173883,
+          "blind_lb": 16404,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0073
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1366,
+          "m": 2915,
+          "cost": 185280,
+          "blind_lb": 16404,
+          "evals": 2840558,
+          "sa_steps": 2840558,
+          "elapsed_sec": 0.5054
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1366,
+          "m": 2915,
+          "cost": 119711,
+          "blind_lb": 16404,
+          "evals": 1533937,
+          "sa_steps": 551501,
+          "elapsed_sec": 0.5329
+        }
+      }
+    },
+    {
+      "index": 8,
+      "name": "c5y",
+      "family": "VLSI",
+      "n": 1202,
+      "m": 2557,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 100264,
+      "petit_normal_true": 743485,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1202,
+          "m": 2557,
+          "cost": 369275,
+          "blind_lb": 16936,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1202,
+          "m": 2557,
+          "cost": 159807,
+          "blind_lb": 16936,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0157
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1202,
+          "m": 2557,
+          "cost": 152782,
+          "blind_lb": 16936,
+          "evals": 1833503,
+          "sa_steps": 1833503,
+          "elapsed_sec": 0.5002
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1202,
+          "m": 2557,
+          "cost": 107627,
+          "blind_lb": 16936,
+          "evals": 1489814,
+          "sa_steps": 443632,
+          "elapsed_sec": 0.5296
+        }
+      }
+    },
+    {
+      "index": 9,
+      "name": "crack",
+      "family": "FEM_Mesh",
+      "n": 10240,
+      "m": 30380,
+      "budget_sec": 1.5,
+      "petit_sa_2003": 1524760,
+      "petit_normal_true": 111329381,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 10240,
+          "m": 30380,
+          "cost": 2194170,
+          "blind_lb": 64939,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0141
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 10240,
+          "m": 30380,
+          "cost": 3001368,
+          "blind_lb": 64939,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.1092
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 10240,
+          "m": 30380,
+          "cost": 2025481,
+          "blind_lb": 64939,
+          "evals": 6565199,
+          "sa_steps": 6565199,
+          "elapsed_sec": 1.5042
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 10240,
+          "m": 30380,
+          "cost": 1585877,
+          "blind_lb": 64939,
+          "evals": 13257627,
+          "sa_steps": 1067756,
+          "elapsed_sec": 1.6177
+        }
+      }
+    },
+    {
+      "index": 10,
+      "name": "gd95c",
+      "family": "GraphDrawing",
+      "n": 62,
+      "m": 144,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 511,
+      "petit_normal_true": 990,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 62,
+          "m": 144,
+          "cost": 1093,
+          "blind_lb": 293,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 62,
+          "m": 144,
+          "cost": 599,
+          "blind_lb": 293,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0003
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 62,
+          "m": 144,
+          "cost": 509,
+          "blind_lb": 293,
+          "evals": 902884,
+          "sa_steps": 902884,
+          "elapsed_sec": 0.5007
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 62,
+          "m": 144,
+          "cost": 509,
+          "blind_lb": 293,
+          "evals": 1024081,
+          "sa_steps": 974249,
+          "elapsed_sec": 0.5113
+        }
+      }
+    },
+    {
+      "index": 11,
+      "name": "gd96a",
+      "family": "GraphDrawing",
+      "n": 1096,
+      "m": 1676,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 96342,
+      "petit_normal_true": 579874,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1096,
+          "m": 1676,
+          "cost": 324880,
+          "blind_lb": 4552,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0073
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1096,
+          "m": 1676,
+          "cost": 152414,
+          "blind_lb": 4552,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0092
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1096,
+          "m": 1676,
+          "cost": 118485,
+          "blind_lb": 4552,
+          "evals": 2459448,
+          "sa_steps": 2459448,
+          "elapsed_sec": 0.5029
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1096,
+          "m": 1676,
+          "cost": 100449,
+          "blind_lb": 4552,
+          "evals": 2376360,
+          "sa_steps": 797316,
+          "elapsed_sec": 0.5212
+        }
+      }
+    },
+    {
+      "index": 12,
+      "name": "gd96b",
+      "family": "GraphDrawing",
+      "n": 111,
+      "m": 193,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 1470,
+      "petit_normal_true": 10887,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 111,
+          "m": 193,
+          "cost": 2912,
+          "blind_lb": 703,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 111,
+          "m": 193,
+          "cost": 2326,
+          "blind_lb": 703,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0004
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 111,
+          "m": 193,
+          "cost": 1500,
+          "blind_lb": 703,
+          "evals": 1530196,
+          "sa_steps": 1530196,
+          "elapsed_sec": 0.5018
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 111,
+          "m": 193,
+          "cost": 1472,
+          "blind_lb": 703,
+          "evals": 1502510,
+          "sa_steps": 1326246,
+          "elapsed_sec": 0.5155
+        }
+      }
+    },
+    {
+      "index": 13,
+      "name": "gd96c",
+      "family": "GraphDrawing",
+      "n": 65,
+      "m": 125,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 524,
+      "petit_normal_true": 2665,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 65,
+          "m": 125,
+          "cost": 711,
+          "blind_lb": 192,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 65,
+          "m": 125,
+          "cost": 701,
+          "blind_lb": 192,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0003
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 65,
+          "m": 125,
+          "cost": 519,
+          "blind_lb": 192,
+          "evals": 1383316,
+          "sa_steps": 1383316,
+          "elapsed_sec": 0.5001
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 65,
+          "m": 125,
+          "cost": 519,
+          "blind_lb": 192,
+          "evals": 1051366,
+          "sa_steps": 985299,
+          "elapsed_sec": 0.5006
+        }
+      }
+    },
+    {
+      "index": 14,
+      "name": "gd96d",
+      "family": "GraphDrawing",
+      "n": 180,
+      "m": 228,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 2417,
+      "petit_normal_true": 11537,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 180,
+          "m": 228,
+          "cost": 10137,
+          "blind_lb": 595,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 180,
+          "m": 228,
+          "cost": 3707,
+          "blind_lb": 595,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0005
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 180,
+          "m": 228,
+          "cost": 2396,
+          "blind_lb": 595,
+          "evals": 1702560,
+          "sa_steps": 1702560,
+          "elapsed_sec": 0.5012
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 180,
+          "m": 228,
+          "cost": 2472,
+          "blind_lb": 595,
+          "evals": 1103290,
+          "sa_steps": 831699,
+          "elapsed_sec": 0.5009
+        }
+      }
+    },
+    {
+      "index": 15,
+      "name": "hc10",
+      "family": "Structured",
+      "n": 1024,
+      "m": 5120,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 523776,
+      "petit_normal_true": 523776,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1024,
+          "m": 5120,
+          "cost": 923780,
+          "blind_lb": 15360,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1024,
+          "m": 5120,
+          "cost": 1552452,
+          "blind_lb": 15360,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0098
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1024,
+          "m": 5120,
+          "cost": 671208,
+          "blind_lb": 15360,
+          "evals": 2279238,
+          "sa_steps": 2279238,
+          "elapsed_sec": 0.502
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1024,
+          "m": 5120,
+          "cost": 523776,
+          "blind_lb": 15360,
+          "evals": 1056935,
+          "sa_steps": 422631,
+          "elapsed_sec": 0.5282
+        }
+      }
+    },
+    {
+      "index": 16,
+      "name": "mesh33x33",
+      "family": "Structured",
+      "n": 1089,
+      "m": 2112,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 32673,
+      "petit_normal_true": 35904,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1089,
+          "m": 2112,
+          "cost": 46816,
+          "blind_lb": 3135,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0002
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1089,
+          "m": 2112,
+          "cost": 36129,
+          "blind_lb": 3135,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0119
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1089,
+          "m": 2112,
+          "cost": 40996,
+          "blind_lb": 3135,
+          "evals": 1894687,
+          "sa_steps": 1894687,
+          "elapsed_sec": 0.5001
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1089,
+          "m": 2112,
+          "cost": 32782,
+          "blind_lb": 3135,
+          "evals": 1488687,
+          "sa_steps": 428346,
+          "elapsed_sec": 0.5151
+        }
+      }
+    },
+    {
+      "index": 17,
+      "name": "randomA1",
+      "family": "Random",
+      "n": 1000,
+      "m": 4974,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 867570,
+      "petit_normal_true": 1688528,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1000,
+          "m": 4974,
+          "cost": 1394464,
+          "blind_lb": 16177,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0006
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1000,
+          "m": 4974,
+          "cost": 1202158,
+          "blind_lb": 16177,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0178
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1000,
+          "m": 4974,
+          "cost": 913318,
+          "blind_lb": 16177,
+          "evals": 785643,
+          "sa_steps": 785643,
+          "elapsed_sec": 0.5058
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1000,
+          "m": 4974,
+          "cost": 927450,
+          "blind_lb": 16177,
+          "evals": 450190,
+          "sa_steps": 146468,
+          "elapsed_sec": 0.5644
+        }
+      }
+    },
+    {
+      "index": 18,
+      "name": "randomA2",
+      "family": "Random",
+      "n": 1000,
+      "m": 24738,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 6528780,
+      "petit_normal_true": 8278100,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1000,
+          "m": 24738,
+          "cost": 7983405,
+          "blind_lb": 323569,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0004
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1000,
+          "m": 24738,
+          "cost": 7901298,
+          "blind_lb": 323569,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0286
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1000,
+          "m": 24738,
+          "cost": 6690484,
+          "blind_lb": 323569,
+          "evals": 278239,
+          "sa_steps": 278239,
+          "elapsed_sec": 0.5063
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1000,
+          "m": 24738,
+          "cost": 6613143,
+          "blind_lb": 323569,
+          "evals": 376039,
+          "sa_steps": 376039,
+          "elapsed_sec": 0.511
+        }
+      }
+    },
+    {
+      "index": 19,
+      "name": "randomA3",
+      "family": "Random",
+      "n": 1000,
+      "m": 49820,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 14202700,
+      "petit_normal_true": 16629337,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1000,
+          "m": 49820,
+          "cost": 16346655,
+          "blind_lb": 1277078,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0008
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1000,
+          "m": 49820,
+          "cost": 16227082,
+          "blind_lb": 1277078,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.2359
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1000,
+          "m": 49820,
+          "cost": 14349364,
+          "blind_lb": 1277078,
+          "evals": 441913,
+          "sa_steps": 441913,
+          "elapsed_sec": 0.5034
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1000,
+          "m": 49820,
+          "cost": 14286333,
+          "blind_lb": 1277078,
+          "evals": 380421,
+          "sa_steps": 380421,
+          "elapsed_sec": 0.5189
+        }
+      }
+    },
+    {
+      "index": 20,
+      "name": "randomA4",
+      "family": "Random",
+      "n": 1000,
+      "m": 8177,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 1721670,
+      "petit_normal_true": 2710738,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1000,
+          "m": 8177,
+          "cost": 2452751,
+          "blind_lb": 39532,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0004
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1000,
+          "m": 8177,
+          "cost": 2449206,
+          "blind_lb": 39532,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0633
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1000,
+          "m": 8177,
+          "cost": 1783354,
+          "blind_lb": 39532,
+          "evals": 1108895,
+          "sa_steps": 1108895,
+          "elapsed_sec": 0.5004
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1000,
+          "m": 8177,
+          "cost": 1737636,
+          "blind_lb": 39532,
+          "evals": 677477,
+          "sa_steps": 677477,
+          "elapsed_sec": 0.5005
+        }
+      }
+    },
+    {
+      "index": 21,
+      "name": "randomG4",
+      "family": "Random",
+      "n": 1000,
+      "m": 8173,
+      "budget_sec": 0.5,
+      "petit_sa_2003": 169128,
+      "petit_normal_true": 2743658,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 1000,
+          "m": 8173,
+          "cost": 277897,
+          "blind_lb": 39973,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0003
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 1000,
+          "m": 8173,
+          "cost": 229129,
+          "blind_lb": 39973,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0219
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 1000,
+          "m": 8173,
+          "cost": 201499,
+          "blind_lb": 39973,
+          "evals": 1804554,
+          "sa_steps": 1804554,
+          "elapsed_sec": 0.5019
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 1000,
+          "m": 8173,
+          "cost": 212324,
+          "blind_lb": 39973,
+          "evals": 638779,
+          "sa_steps": 638779,
+          "elapsed_sec": 0.51
+        }
+      }
+    },
+    {
+      "index": 22,
+      "name": "whitaker3",
+      "family": "FEM_Mesh",
+      "n": 9800,
+      "m": 28989,
+      "budget_sec": 1.5,
+      "petit_sa_2003": 1304380,
+      "petit_normal_true": 9029276,
+      "arms": {
+        "RCM_CuthillMcKee": {
+          "mode": "rcm",
+          "n": 9800,
+          "m": 28989,
+          "cost": 1406836,
+          "blind_lb": 57824,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0059
+        },
+        "Spectral_Fiedler": {
+          "mode": "spectral",
+          "n": 9800,
+          "m": 28989,
+          "cost": 2690382,
+          "blind_lb": 57824,
+          "evals": 0,
+          "sa_steps": 0,
+          "elapsed_sec": 0.0595
+        },
+        "SA_Random_Abl": {
+          "mode": "sa_rand",
+          "n": 9800,
+          "m": 28989,
+          "cost": 1384120,
+          "blind_lb": 57824,
+          "evals": 7798004,
+          "sa_steps": 7798004,
+          "elapsed_sec": 1.5026
+        },
+        "BW_MINLA_PRISM": {
+          "mode": "prism",
+          "n": 9800,
+          "m": 28989,
+          "cost": 1187371,
+          "blind_lb": 57824,
+          "evals": 12822444,
+          "sa_steps": 1109289,
+          "elapsed_sec": 1.5529
+        }
+      }
+    }
+  ]
+}

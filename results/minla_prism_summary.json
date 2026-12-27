@@ -1,0 +1,124 @@
+{
+  "benchmark": "Official Jordi Petit (2003, ACM JEA) 22-Graph Minimum Linear Arrangement (MinLA) VLSI, FEM Mesh, Graph-Drawing, Structured, and Random Benchmark Suite",
+  "archive_sha256": "69f2b258f866122ed1cd8517ad41c5866940db1a3642db0e1b4e1315715d7621",
+  "total_instances": 22,
+  "forensic_audit": {
+    "total_exact_parity": 22,
+    "sorted_csr_exact": 18,
+    "unsorted_csr_takewhile_exact": 4,
+    "unsorted_csr_graphs": [
+      "3elt",
+      "crack",
+      "gd95c",
+      "whitaker3"
+    ]
+  },
+  "ablation_88_1t": {
+    "total_runs": 88,
+    "wall_sec": 12.01,
+    "arm_summary": {
+      "RCM_CuthillMcKee": {
+        "mean_gap_vs_petit_sa_pct": 220.4058,
+        "median_gap_vs_petit_sa_pct": 113.8943,
+        "mean_reduction_vs_normal_pct": 26.8209,
+        "total_wirelength_sum": 36958230
+      },
+      "Spectral_Fiedler": {
+        "mean_gap_vs_petit_sa_pct": 72.1205,
+        "median_gap_vs_petit_sa_pct": 53.3719,
+        "mean_reduction_vs_normal_pct": 43.3164,
+        "total_wirelength_sum": 37262233
+      },
+      "SA_Random_Abl": {
+        "mean_gap_vs_petit_sa_pct": 29.1596,
+        "median_gap_vs_petit_sa_pct": 25.4736,
+        "mean_reduction_vs_normal_pct": 54.4408,
+        "total_wirelength_sum": 30214592
+      },
+      "BW_MINLA_PRISM": {
+        "mean_gap_vs_petit_sa_pct": 0.8795,
+        "median_gap_vs_petit_sa_pct": 1.2922,
+        "mean_reduction_vs_normal_pct": 63.1721,
+        "total_wirelength_sum": 28402338
+      }
+    },
+    "paired_wilcoxon_vs_prism": {
+      "RCM_CuthillMcKee": {
+        "wins": 22,
+        "ties": 0,
+        "losses": 0,
+        "mean_improvement_pct": 49.1289,
+        "wilcoxon_stat": 253.0,
+        "p_value_one_sided": 2.384185791015625e-07
+      },
+      "Spectral_Fiedler": {
+        "wins": 22,
+        "ties": 0,
+        "losses": 0,
+        "mean_improvement_pct": 33.113,
+        "wilcoxon_stat": 253.0,
+        "p_value_one_sided": 2.384185791015625e-07
+      },
+      "SA_Random_Abl": {
+        "wins": 17,
+        "ties": 2,
+        "losses": 3,
+        "mean_improvement_pct": 17.8507,
+        "wilcoxon_stat": 197.0,
+        "p_value_one_sided": 8.392333984375e-05
+      }
+    }
+  },
+  "push_22_8t": {
+    "verified_certificates": 22,
+    "total_vertices_verified": 44366,
+    "total_edges_verified": 204049,
+    "total_drift": 0,
+    "wall_sec": 79.75,
+    "beats_petit_sa_2003": 14,
+    "ties_petit_sa_2003": 1,
+    "losses_petit_sa_2003": 7,
+    "mean_gain_vs_petit_sa_pct": 3.6445,
+    "median_gain_vs_petit_sa_pct": 0.6464,
+    "mean_reduction_vs_normal_pct": 64.0536,
+    "wilcoxon_vs_petit_sa_p_one_sided": 0.24740123748779297,
+    "combined_22_certs_sha256": "6d1f44945156456c8ae3d6a6064e5bf62a372de377b02441ff5f88be7006b1dc",
+    "by_family": {
+      "Structured": {
+        "count": 3,
+        "beats_or_ties_petit_sa": 3,
+        "strict_beats_petit_sa": 2,
+        "mean_gain_vs_petit_sa_pct": 14.8493,
+        "mean_reduction_vs_normal_pct": 36.6442
+      },
+      "FEM_Mesh": {
+        "count": 4,
+        "beats_or_ties_petit_sa": 3,
+        "strict_beats_petit_sa": 3,
+        "mean_gain_vs_petit_sa_pct": 3.0138,
+        "mean_reduction_vs_normal_pct": 69.8712
+      },
+      "VLSI": {
+        "count": 5,
+        "beats_or_ties_petit_sa": 4,
+        "strict_beats_petit_sa": 4,
+        "mean_gain_vs_petit_sa_pct": 0.9703,
+        "mean_reduction_vs_normal_pct": 85.2407
+      },
+      "GraphDrawing": {
+        "count": 5,
+        "beats_or_ties_petit_sa": 4,
+        "strict_beats_petit_sa": 4,
+        "mean_gain_vs_petit_sa_pct": 1.0521,
+        "mean_reduction_vs_normal_pct": 75.7223
+      },
+      "Random": {
+        "count": 5,
+        "beats_or_ties_petit_sa": 1,
+        "strict_beats_petit_sa": 1,
+        "mean_gain_vs_petit_sa_pct": 2.6926,
+        "mean_reduction_vs_normal_pct": 42.9895
+      }
+    }
+  }
+}
